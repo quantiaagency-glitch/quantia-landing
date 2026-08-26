@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantia — Automatización e Inteligencia Artificial para tu Negocio</title>
+    <meta name="description" content="Automatizamos tu negocio con Inteligencia Artificial. Chatbots, automatización de procesos y soluciones a medida. Más resultados, menos trabajo manual.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <img src="logo-nav.png" alt="Quantia" class="logo-img">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#servicios">Servicios</a>
+                <a href="#proceso">Proceso</a>
+                <a href="#resultados">Resultados</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contacto">Contacto</a>
+                <a href="https://wa.me/59898598841?text=Hola%20Quantia!%20Me%20interesa%20saber%20más%20sobre%20sus%20servicios" target="_blank" class="nav-cta">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Escribinos
+                </a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-grid-lines"></div>
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-badge">
+                <span class="badge-pulse"></span>
+                Automatización &plus; Inteligencia Artificial
+            </div>
+            <h1 class="hero-title">
+                Tu negocio en<br><span class="accent-text">piloto automático</span> con IA
+            </h1>
+            <p class="hero-subtitle">
+                Eliminamos las tareas repetitivas, automatizamos tus procesos y creamos asistentes inteligentes que trabajan por vos las 24 horas. <strong>Más clientes, menos trabajo manual.</strong>
+            </p>
+            <div class="hero-actions">
+                <a href="https://wa.me/59898598841?text=Hola%20Quantia!%20Me%20interesa%20saber%20más%20sobre%20sus%20servicios" target="_blank" class="btn btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    <span>Hablemos por WhatsApp</span>
+                </a>
+                <a href="#contacto" class="btn btn-ghost">
+                    <span>Dejá tus datos</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+                </a>
+            </div>
+            <div class="hero-metrics">
+                <div class="metric">
+                    <div class="metric-value"><span data-target="85">0</span><span class="metric-unit">%</span></div>
+                    <div class="metric-label">Reducción de trabajo manual</div>
+                </div>
+                <div class="metric-sep"></div>
+                <div class="metric">
+                    <div class="metric-value">24<span class="metric-unit">/7</span></div>
+                    <div class="metric-label">Atención automática</div>
+                </div>
+                <div class="metric-sep"></div>
+                <div class="metric">
+                    <div class="metric-value"><span data-target="10">0</span><span class="metric-unit">x</span></div>
+                    <div class="metric-label">Más productividad</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">El Problema</span>
+                <h2 class="section-title">¿Te suena familiar?</h2>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h3>Perdés horas en tareas repetitivas</h3>
+                    <p>Copiar datos, responder los mismos mensajes, actualizar planillas... tiempo que podrías usar para crecer.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3>No podés atender todos los mensajes</h3>
+                    <p>Clientes que escriben a las 11pm, leads que se enfrían porque tardás en responder, oportunidades perdidas.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Tu negocio depende 100% de vos</h3>
+                    <p>Si no estás, nada funciona. No podés delegar porque "nadie lo hace como vos". Estás atrapado.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h3>La competencia ya usa IA</h3>
+                    <p>Mientras vos hacés todo manual, otros ya están automatizando y escalando. Cada día que pasa, la brecha crece.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Servicios</span>
+                <h2 class="section-title">Soluciones que <span class="accent-text">transforman</span> negocios</h2>
+                <p class="section-subtitle">Cada servicio está diseñado para darte resultados concretos y medibles desde el primer mes.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card featured">
+                    <div class="service-label">Más solicitado</div>
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
+                    </div>
+                    <h3>Chatbots Inteligentes con IA</h3>
+                    <p>Asistentes virtuales que atienden a tus clientes 24/7 por WhatsApp, Instagram o tu web. Responden consultas, agendan citas, califican leads y venden por vos.</p>
+                    <ul class="feature-list">
+                        <li>Respuestas naturales con IA — no bots genéricos</li>
+                        <li>WhatsApp, Instagram, web y más</li>
+                        <li>Integración con tu CRM y calendario</li>
+                        <li>Reportes de conversaciones y métricas</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="price-label">Desde</span>
+                        <span class="price-value">$500 USD</span>
+                    </div>
+                    <a href="https://wa.me/59898598841?text=Hola!%20Me%20interesa%20el%20servicio%20de%20Chatbot%20con%20IA" target="_blank" class="btn btn-primary btn-block">Consultar por WhatsApp</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h3>Automatización de Procesos</h3>
+                    <p>Conectamos todas tus herramientas para que la información fluya sola. Eliminamos el trabajo manual y los errores humanos.</p>
+                    <ul class="feature-list">
+                        <li>Integración de apps (CRM, email, pagos)</li>
+                        <li>Flujos automatizados de ventas</li>
+                        <li>Notificaciones y seguimientos automáticos</li>
+                        <li>Reportes y dashboards en tiempo real</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="price-label">Desde</span>
+                        <span class="price-value">$300 USD</span>
+                    </div>
+                    <a href="https://wa.me/59898598841?text=Hola!%20Me%20interesa%20automatizar%20procesos%20en%20mi%20negocio" target="_blank" class="btn btn-outline btn-block">Consultar por WhatsApp</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    </div>
+                    <h3>Soluciones IA a Medida</h3>
+                    <p>Desarrollamos herramientas personalizadas con inteligencia artificial para resolver los desafíos únicos de tu negocio.</p>
+                    <ul class="feature-list">
+                        <li>Análisis de datos con IA</li>
+                        <li>Generación automática de contenido</li>
+                        <li>Sistemas de recomendación</li>
+                        <li>Transformación digital completa</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="price-label">Desde</span>
+                        <span class="price-value">$2,000 USD</span>
+                    </div>
+                    <a href="https://wa.me/59898598841?text=Hola!%20Necesito%20una%20solución%20de%20IA%20a%20medida" target="_blank" class="btn btn-outline btn-block">Consultar por WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="proceso">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Proceso</span>
+                <h2 class="section-title">De la idea al resultado en <span class="accent-text">4 pasos</span></h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">01</span>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="step-body">
+                        <h3>Diagnóstico inicial</h3>
+                        <p>Nos contás tu situación por WhatsApp o con el formulario. Analizamos tu negocio e identificamos oportunidades de automatización.</p>
+                        <span class="step-tag">Primer contacto</span>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">02</span>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="step-body">
+                        <h3>Propuesta personalizada</h3>
+                        <p>Diseñamos una solución a medida con alcance, timeline y precio claros. Sin letra chica, sin sorpresas.</p>
+                        <span class="step-tag">24-48 horas</span>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">03</span>
+                        <div class="step-line"></div>
+                    </div>
+                    <div class="step-body">
+                        <h3>Implementación</h3>
+                        <p>Construimos, probamos y lanzamos tu solución. Te mantenemos informado en cada paso y pedimos tu feedback.</p>
+                        <span class="step-tag">1-3 semanas</span>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-marker">
+                        <span class="step-num">04</span>
+                    </div>
+                    <div class="step-body">
+                        <h3>Soporte + optimización</h3>
+                        <p>No te dejamos solo. Brindamos soporte continuo y optimizamos tu solución para que cada vez funcione mejor.</p>
+                        <span class="step-tag">Continuo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results" id="resultados">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Resultados</span>
+                <h2 class="section-title">Lo que logramos para <span class="accent-text">nuestros clientes</span></h2>
+            </div>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-visual">
+                        <span class="result-big">4h</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        <span class="result-big accent-text">15m</span>
+                    </div>
+                    <p>Lo que antes tomaba 4 horas de trabajo manual, ahora se resuelve en 15 minutos con automatización.</p>
+                    <span class="result-tag">Automatización de Procesos</span>
+                </div>
+                <div class="result-card">
+                    <div class="result-visual">
+                        <span class="result-big accent-text">24/7</span>
+                    </div>
+                    <p>Chatbot atendiendo consultas y agendando citas mientras el dueño duerme. Sin perder un solo lead.</p>
+                    <span class="result-tag">Chatbot con IA</span>
+                </div>
+                <div class="result-card">
+                    <div class="result-visual">
+                        <span class="result-big accent-text">3x</span>
+                        <span class="result-small">ventas</span>
+                    </div>
+                    <p>Triplicó sus ventas al automatizar el seguimiento de leads y las respuestas a consultas frecuentes.</p>
+                    <span class="result-tag">Automatización + Chatbot</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA — Audit Section -->
+    <section class="audit-section">
+        <div class="container">
+            <div class="audit-box">
+                <div class="audit-content">
+                    <span class="section-tag">Sin costo</span>
+                    <h2>Diagnóstico de automatización <span class="accent-text">gratuito</span></h2>
+                    <p>Escribinos por WhatsApp y en pocos minutos te mostramos exactamente qué procesos podés automatizar y cuánto tiempo y dinero vas a ahorrar.</p>
+                    <ul class="check-list">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Diagnóstico personalizado de tu negocio
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Mapa de oportunidades de automatización
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Estimación de ahorro de tiempo y dinero
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+                            Sin compromiso, sin venta agresiva
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/59898598841?text=Hola%20Quantia!%20Quiero%20mi%20diagnóstico%20gratuito%20de%20automatización" target="_blank" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        <span>Escribinos por WhatsApp</span>
+                    </a>
+                    <p class="audit-note">Solo 5 diagnósticos disponibles por semana</p>
+                </div>
+                <div class="audit-visual">
+                    <div class="mockup-window">
+                        <div class="mockup-bar">
+                            <span class="dot dot-r"></span>
+                            <span class="dot dot-y"></span>
+                            <span class="dot dot-g"></span>
+                            <span class="mockup-title">Reporte de Diagnóstico</span>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="mockup-row-title"></div>
+                            <div class="mockup-bars">
+                                <div class="m-bar-group">
+                                    <div class="m-bar" style="--h:85%"></div>
+                                    <span>Ahorro</span>
+                                </div>
+                                <div class="m-bar-group">
+                                    <div class="m-bar" style="--h:60%"></div>
+                                    <span>Eficiencia</span>
+                                </div>
+                                <div class="m-bar-group">
+                                    <div class="m-bar" style="--h:92%"></div>
+                                    <span>ROI</span>
+                                </div>
+                            </div>
+                            <div class="mockup-line"></div>
+                            <div class="mockup-line short"></div>
+                            <div class="mockup-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Preguntas frecuentes</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>¿Cuánto tiempo tarda la implementación?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Depende del proyecto. Un chatbot básico puede estar listo en 3-5 días. Una automatización completa de procesos entre 1-3 semanas. Proyectos custom de IA pueden tomar 3-6 semanas. En el diagnóstico te damos un timeline exacto.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>¿Necesito conocimientos técnicos?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Para nada. Nosotros nos encargamos de todo lo técnico. Te entregamos todo funcionando y te enseñamos a usarlo. Es tan fácil como usar WhatsApp.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>¿Qué pasa si no funciona o no me gusta?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Trabajamos con revisiones incluidas hasta que quedes 100% conforme. Antes de empezar te mostramos exactamente qué vamos a hacer, así no hay sorpresas.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>¿Para qué tipo de negocios sirve?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Para cualquier negocio que tenga procesos repetitivos o necesite atender clientes: e-commerce, servicios profesionales, agencias, clínicas, restaurantes, inmobiliarias, coaches, consultores... Si tenés un negocio, la IA puede mejorarlo.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>¿Cuál es la inversión?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Nuestros servicios arrancan desde $300 USD para automatizaciones simples y van hasta $10,000+ USD para proyectos complejos. Siempre te damos un presupuesto claro antes de empezar. El diagnóstico inicial es 100% gratuito.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>¿Dan soporte después de la implementación?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Sí. Todos nuestros proyectos incluyen soporte post-implementación. También ofrecemos planes de retainer mensual para quienes quieren mejoras continuas y soporte prioritario.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Form Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contacto</span>
+                <h2 class="section-title">¿Preferís dejar tus datos?</h2>
+                <p class="section-subtitle">Completá el formulario y nos comunicamos con vos en menos de 24 horas.</p>
+            </div>
+            <div class="contact-layout">
+                <!-- FORM: Sends data to Google Sheets via Apps Script natively -->
+                <form class="contact-form" id="contactForm" action="https://script.google.com/macros/s/AKfycbxXyTY0xtmbITGGK5G8A4fJCbpMN1Ahlo_PFs0TY4epM7zvTJx_4pzu-OjEHz1_7u_t/exec" method="GET" target="_blank">
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email">Correo electrónico *</label>
+                            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="telefono">Teléfono / WhatsApp *</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+598 99 123 456" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="empresa">Nombre de tu empresa</label>
+                            <input type="text" id="empresa" name="empresa" placeholder="Tu empresa o negocio">
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="servicio">¿Qué servicio te interesa? *</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="" disabled selected>Seleccioná una opción</option>
+                            <option value="Chatbot con IA">Chatbot Inteligente con IA</option>
+                            <option value="Automatización de procesos">Automatización de Procesos</option>
+                            <option value="Solución IA a medida">Solución IA a Medida</option>
+                            <option value="No sé, necesito asesoría">No sé qué necesito — quiero asesoría</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="consulta">¿Cuál es tu mayor desafío hoy?</label>
+                        <textarea id="consulta" name="consulta" rows="4" placeholder="Contanos brevemente qué procesos te quitan más tiempo o qué problema querés resolver..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                        <span>Enviar consulta</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <p class="form-note">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        Tu información está segura. No compartimos tus datos con terceros.
+                    </p>
+                </form>
+                
+                <!-- Iframe oculto para recibir la respuesta sin recargar la página -->
+                <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+                
+                <div class="contact-sidebar">
+                    <div class="sidebar-card primary-card">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        <h4>WhatsApp directo</h4>
+                        <p>La forma más rápida de contactarnos. Te respondemos en minutos.</p>
+                        <a href="https://wa.me/59898598841?text=Hola%20Quantia!" target="_blank" class="btn btn-primary btn-block btn-sm">Abrir WhatsApp</a>
+                    </div>
+                    <div class="sidebar-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <h4>Email</h4>
+                        <p>quantiaagency@gmail.com</p>
+                    </div>
+                    <div class="sidebar-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        <h4>Instagram</h4>
+                        <p>@quantia.automatizacion</p>
+                    </div>
+                    <div class="sidebar-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <h4>Tiempo de respuesta</h4>
+                        <p>Menos de 24 horas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <img src="logo-nav.png" alt="Quantia" class="logo-img">
+                    </a>
+                    <p>Automatización e Inteligencia Artificial para negocios que quieren crecer sin límites.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <a href="#servicios">Chatbots con IA</a>
+                    <a href="#servicios">Automatización</a>
+                    <a href="#servicios">Soluciones Custom</a>
+                    <a href="#contacto">Diagnóstico Gratuito</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <a href="#proceso">Cómo Trabajamos</a>
+                    <a href="#resultados">Resultados</a>
+                    <a href="#faq">Preguntas Frecuentes</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Quantia. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/59898598841?text=Hola%20Quantia!%20Me%20interesa%20saber%20más" target="_blank" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="script.js?v=2"></script>
+</body>
+</html>
